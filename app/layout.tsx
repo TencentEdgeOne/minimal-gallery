@@ -10,8 +10,9 @@ const cormorant = Cormorant({
 })
 
 export const metadata: Metadata = {
-  title: 'Nimmal Gallery',
-  description: 'A collection of visual stories',
+  title: 'Nimmal Gallery | EdgeOne Makers',
+  description: 'A collection of visual stories · Demo only · EdgeOne Makers',
+  keywords: "EdgeOne Makers, Demo only",
 }
 
 export default function RootLayout({
